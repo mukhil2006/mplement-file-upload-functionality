@@ -1,0 +1,23 @@
+{
+  "name": "premium-file-upload",
+  "version": "1.0.0",
+  "description": "Premium file upload application with Express and Vanilla JS/CSS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "file-upload",
+    "express",
+    "multer",
+    "glassmorphism",
+    "vanilla-css"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
